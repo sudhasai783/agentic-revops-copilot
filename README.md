@@ -1,4 +1,4 @@
-# Agentic Revenue Ops Copilot (Simplified, Portfolio-Ready)
+# Agentic Revenue Ops Copilot 
 
 A small **multi-agent** system that detects revenue anomalies and generates an executive **report** grounded in your own **knowledge base (RAG-lite)**.
 
@@ -8,7 +8,6 @@ A small **multi-agent** system that detects revenue anomalies and generates an e
 - **LLM**: optional OpenAI for fluent reports (falls back to deterministic template)
 - **API**: FastAPI endpoints to detect + report
 
-> Designed to match job descriptions asking for *agentic AI, RAG, evaluation, observability* — without heavy infra.
 
 ---
 
@@ -65,23 +64,3 @@ agentic-revops-copilot/
    └─ eval_anomalies.py    # tiny evaluation harness (precision/recall on injected anomalies)
 ```
 
----
-
-## Why recruiters care
-
-- **Agentic pattern** (detector → planner/reporter) rather than a single LLM call  
-- **RAG grounding** from your own KB (policies, playbooks, SLAs)  
-- **Observability hooks** (timings, counts, thresholds) ready to extend  
-- **Graceful fallback** when LLM quota is hit (you can demo locally for free)
-
----
-
-## Talking points for interviews
-
-- How you computed **rolling z-scores** and tuned thresholds to balance precision/recall.  
-- How the retriever surfaces **relevant KB snippets** as *sources* in the report.  
-- Why the system is **idempotent** and can run on a schedule (daily).  
-- How you’d extend to **LangGraph** (add an Orchestrator node directing agents based on signals).  
-- How to deploy via **Docker** and add **A/B prompt tests** in `/eval`.
-
----
